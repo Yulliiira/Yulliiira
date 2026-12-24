@@ -8,7 +8,7 @@
 - SQL, MySQL, MongoDB
 
 📫 How to reach me:
-- Telegram: (https://t.me/yulliiira)
+- Telegram: (https://t.me/yuliya_raskatova)
 
 🌱 Always open to new projects and challenges!
 
